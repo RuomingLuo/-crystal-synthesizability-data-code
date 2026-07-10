@@ -1,0 +1,9 @@
+potential  nep.txt
+velocity   1000
+
+# ti_spring
+ensemble ti_spring temp 1000 tequil 10000 tswitch 100000 press 0.0
+time_step  1
+dump_thermo  1000
+dump_position 1000
+run 220000
